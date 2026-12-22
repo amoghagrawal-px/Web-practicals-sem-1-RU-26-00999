@@ -1,0 +1,29 @@
+body {
+    font-family: Arial;
+    background-color: #f2f2f2;
+    margin: 20px;
+}
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+.menu {
+    background-color: navy;
+    padding: 12px;
+    text-align: center;
+}
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+.menu a:hover {
+    color: yellow;
+}
+.course {
+    background-color: lightblue;
+    border: 1px solid blue;
+    padding: 15px;
+    margin: 10px;
+    width: 250px;
+}
